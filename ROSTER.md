@@ -80,7 +80,7 @@
 | W100-25 | Finite retry policy | [Chat](https://chatgpt.com/c/6b14d970-b324-83e9-8670-b1b4f044c877) | ASC |
 | W100-26 | Resume receipt conflict | [Chat](https://chatgpt.com/c/6b14d974-5e04-83ea-9c31-74b2114ec2d6) | ASC |
 | W100-27 | Compatibility boundary | [Chat](https://chatgpt.com/c/6b14d983-9094-83e9-91a5-ca497d9cc6a2) | ASC |
-| W100-28 | Resource evidence decay | [Chat](https://chatgpt.com/c/6b14d987-0c60-83ea-bd32-88741b4edc0f) | ASC |
+| W100-28 | Resource evidence decay | [Chat](https://chatgpt.com/c/6b14d987-0c60-83e9-bd32-88741b4edc0f) | ASC |
 | W100-29 | Recommendation evaluation | [Chat](https://chatgpt.com/c/6b14d98a-818c-83e9-bdd9-1cd6aacdb166) | ASC |
 | W100-30 | Clean stop acceptance | [Chat](https://chatgpt.com/c/6b14d98e-6328-83ea-bba0-152f2c303f78) | ASC |
 | W100-31 | Schema drift sentinels | [Chat](https://chatgpt.com/c/6b14d997-79e8-83ea-9e6a-a2dc0e46e584) | DATA |
