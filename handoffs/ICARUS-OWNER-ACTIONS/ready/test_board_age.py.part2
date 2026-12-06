@@ -1,0 +1,13 @@
+        self.assertGreater(r["age_minutes"], 30)
+
+    def test_board_that_did_not_land_fails(self):
+        r = _verify(_stamp(1), _stamp(8), max_age_minutes=30)
+        self.assertFalse(r["ok"])
+        self.assertIn("did not land", r["reason"])
+
+    def test_unreadable_board_fails_closed(self):
+        def boom(root, ref):
+            raise RuntimeError("could not read origin/main")
+        orig = publish.read_published_board
+        publish.read_published_board = boom
+        try:
