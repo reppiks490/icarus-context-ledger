@@ -1,0 +1,8 @@
+# MFFU Windows SDK-reference compile probe 001
+
+Compiled the pinned AddOn source in a disposable folder on the owner's Windows PC using the installed .NET Framework C# compiler `14.8.10001.0` and verified copies of genuine NinjaTrader `8.1.9.2` Core/Gui DLLs. All three inputs matched the SHA-256 pins in [compile-readiness-001.md](compile-readiness-001.md).
+
+- Command form: `csc.exe /nologo /noconfig /nostdlib+ /target:library /out:<temporary DLL> /r:<pinned SDK and .NET references> <pinned source>`.
+- First invocation failed before compilation because PowerShell split `/out:` from its path. Corrected argument construction; second run exit 0, no compiler diagnostics, probe DLL SHA-256 `fe43042ed17854253216ebdace9f56e9b3ce2848877f59c5240569f500049a63`. Temporary source, reference copies, and output removed. The DLL was never loaded or installed.
+- Confirms the standalone source compiles against the referenced SDK. **Does not certify NinjaScript Editor whole-library compilation, AddOn lifecycle, genuine MFFU Simulation readback, or release readiness.** No launch, profile changes, runtime connection, credentials, arming, or orders.
+- Existing everyday profile and a backup were observed; no isolated NinjaTrader setup was identified. Do not treat the backup as a runnable profile or compile into the everyday installation. Next: identify an authorized disposable profile or test environment, verify separation, then carry out the NinjaScript Editor compile. Release remains HOLD.
