@@ -1,0 +1,396 @@
+{
+  "version": "1",
+  "status": "drafts_only_unattended_sender_not_verified",
+  "scope": "Original 50 existing ChatGPT conversations",
+  "confirmed_not_to_resend": [
+    "MAIN",
+    "P50-06"
+  ],
+  "verification_rule": "Use the exact conversation. Confirm the posted user-message ID or link; never count a draft or uncertain attempt and do not automatically retry an uncertain send. Stop on a loading restriction, busy conversation, or any mismatch. No third-party credentials or session sharing.",
+  "items": [
+    {
+      "job_id": "LOOP",
+      "conversation_url": "https://chatgpt.com/c/6b144fb5-8e88-83e8-8b53-0803412f511a",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b144fb5-8e88-83e8-8b53-0803412f511a?messageId=31cd2e0f-7423-41f3-b62e-3ddeca7e2508",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/LOOP",
+      "prompt": "ICARUS Context Ledger checkpoint | LOOP\nPreserve the exact A30 trace/runtime pins, raw traces missing, restart and admission evidence, and next independent native acceptance gate. Distinguish deterministic replay from model inference. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/LOOP/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "HERMES",
+      "conversation_url": "https://chatgpt.com/c/6b148434-5ab8-83e9-9053-ad324be60402",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b148434-5ab8-83e9-9053-ad324be60402?messageId=ae69a700-1b37-4869-9658-5a9cc94e6a30",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/HERMES",
+      "prompt": "ICARUS Context Ledger checkpoint | HERMES\nPreserve the authenticated chronology and strongest rejects. Label Nov 26 forwarding time and Nov 27 retrospective commentary separately from any original issuance; no new broad search. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/HERMES/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "CHRONOS",
+      "conversation_url": "https://chatgpt.com/c/6b14902d-1500-83ea-847e-2b9389ca1509",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14902d-1500-83ea-847e-2b9389ca1509?messageId=555077c9-ea6a-4782-b408-fc9a10bd1fe4",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/CHRONOS",
+      "prompt": "ICARUS Context Ledger checkpoint | CHRONOS\nPreserve C41 pins, Windows replay command and C40 RED/C41 GREEN, the durable 15-slot denominator and cooperative lease boundary. Record QP-001 status without claiming or repeating its separate execution. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/CHRONOS/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MNEMOSYNE",
+      "conversation_url": "https://chatgpt.com/c/6b148b54-dd08-83ea-b402-b17a467fbda0",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b148b54-dd08-83ea-b402-b17a467fbda0?messageId=18476dc9-e294-40fe-ba5e-fa327935546c",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MNEMOSYNE",
+      "prompt": "ICARUS Context Ledger checkpoint | MNEMOSYNE\nPreserve M16 source lineage and the M17 exact crop manifest if available. Distinguish the two original image hashes from derivative crops; record anchor, axis and dated-contract uncertainty. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MNEMOSYNE/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ATHENA",
+      "conversation_url": "https://chatgpt.com/c/6b1487d4-3c9c-83e9-930f-4b58bdabe666",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b1487d4-3c9c-83e9-930f-4b58bdabe666?messageId=adc24a37-308e-4dd4-9d60-a9743e30f5a7",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ATHENA",
+      "prompt": "ICARUS Context Ledger checkpoint | ATHENA\nPreserve A42’s exact independent Windows replay and four path-alias results, the failure reproduced on C40 and remaining threat-model limits. Name the next independent test, not an existing repair. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ATHENA/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "PYTHAGORAS",
+      "conversation_url": "https://chatgpt.com/c/6b1488d3-7808-83ea-bfb4-426aeab2a594",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b1488d3-7808-83ea-bfb4-426aeab2a594?messageId=09febe1c-69fe-43ee-8d01-4d1a3b42cf1f",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/PYTHAGORAS",
+      "prompt": "ICARUS Context Ledger checkpoint | PYTHAGORAS\nPreserve the P34 qualification gate and source-bound falsification criteria. Keep it parked until exact anchor, orientation, dated contract and independent calibration qualify; don't repeat rejected frames. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/PYTHAGORAS/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MFFU-01",
+      "conversation_url": "https://chatgpt.com/c/6b14cf8d-5bd4-83ea-af9b-ef6d0aec83c8",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cf8d-5bd4-83ea-af9b-ef6d0aec83c8?messageId=33c1d625-bb3d-4f99-b6ee-018118975f0b",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MFFU-01",
+      "prompt": "ICARUS Context Ledger checkpoint | MFFU-01\nPreserve the exact RC1 archive identity, checksum, installer/preflight path disagreement, and any package contents still on hold for provenance. Identify the actual file pair and release owner. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MFFU-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MFFU-02",
+      "conversation_url": "https://chatgpt.com/c/6b14cfe2-bd60-83e9-8dfc-0518a932583f",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cfe2-bd60-83e9-8dfc-0518a932583f?messageId=94ed53f1-ec44-439c-8701-49ca815ccf47",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MFFU-02",
+      "prompt": "ICARUS Context Ledger checkpoint | MFFU-02\nPreserve the negative Simulation readiness matrix and the exact account, mode, freshness and missing-input gates. Separate a built-in NinjaTrader compile from authenticated MFFU readback. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MFFU-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MFFU-03",
+      "conversation_url": "https://chatgpt.com/c/6b14cfec-e338-83ea-88c0-f1ec2423e829",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cfec-e338-83ea-88c0-f1ec2423e829?messageId=6acd4fca-1bb4-48b3-9461-4cadb3dc7f3f",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MFFU-03",
+      "prompt": "ICARUS Context Ledger checkpoint | MFFU-03\nPreserve the rollback boundary, restore evidence and exact abort conditions; mark steps not exercised on Windows and name the release owner. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MFFU-03/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MFFU-04",
+      "conversation_url": "https://chatgpt.com/c/6b14cff5-7930-83ea-9c70-0484922002dd",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cff5-7930-83ea-9c70-0484922002dd?messageId=d8120d57-d439-4b2c-9ee4-345e76210a33",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MFFU-04",
+      "prompt": "ICARUS Context Ledger checkpoint | MFFU-04\nPreserve NinjaScript source identity and exact compile evidence, differentiating a code review, built-in Simulation compile, and genuine MFFU account acceptance. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MFFU-04/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MFFU-05",
+      "conversation_url": "https://chatgpt.com/c/6b14cfff-bb2c-83e9-97ea-cf97e5debad2",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cfff-bb2c-83e9-97ea-cf97e5debad2?messageId=628d3419-842d-4dcc-8355-5db4d69f9881",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MFFU-05",
+      "prompt": "ICARUS Context Ledger checkpoint | MFFU-05\nPreserve the isolated paper risk test results, including which rule failures must halt and which account-specific rules remain unverified. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MFFU-05/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "MFFU-06",
+      "conversation_url": "https://chatgpt.com/c/6b14d017-ba7c-83ea-a809-a13b8d82640f",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d017-ba7c-83ea-a809-a13b8d82640f?messageId=11236d9a-b814-41ac-a8ac-260464d281a2",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/MFFU-06",
+      "prompt": "ICARUS Context Ledger checkpoint | MFFU-06\nPreserve the clean Windows handoff runbook, exact source hashes and stop/rollback checklist. Separate fixture runs from an actual clean install or Simulation readback. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/MFFU-06/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ORACLE-01",
+      "conversation_url": "https://chatgpt.com/c/6b14cfba-c7d4-83ea-97e2-e69551917762",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cfba-c7d4-83ea-97e2-e69551917762?messageId=f222646e-dc61-4ce5-bae2-56d471da61bd",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ORACLE-01",
+      "prompt": "ICARUS Context Ledger checkpoint | ORACLE-01\nPreserve the pinned C40 sources actually reproduced, seven fixture checks, and 15-slot partition. Linux proof must not certify Windows concurrency. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ORACLE-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ORACLE-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d021-0ef0-83e9-9371-f92f33cc5bd7",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d021-0ef0-83e9-9371-f92f33cc5bd7?messageId=3ddc29c2-8f73-46c7-bbda-b8ce32bdb85e",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ORACLE-02",
+      "prompt": "ICARUS Context Ledger checkpoint | ORACLE-02\nPreserve the per-contract provider and point-in-time evidence requirements, including which availability/entitlement fields remain unresolved and why the matrix is not an access receipt. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ORACLE-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ORACLE-03",
+      "conversation_url": "https://chatgpt.com/c/6b14d02b-9e94-83e9-b8b8-29001958b4e5",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d02b-9e94-83e9-b8b8-29001958b4e5?messageId=5cabe5bd-76b9-432c-9034-7e723fed3e1d",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ORACLE-03",
+      "prompt": "ICARUS Context Ledger checkpoint | ORACLE-03\nPreserve the preregistered matched comparator and tie/missing rules, with immutable cohort version and what would falsify the interpretation without looking at scores. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ORACLE-03/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ORACLE-04",
+      "conversation_url": "https://chatgpt.com/c/6b14d034-9150-83e8-8996-3bec3afde52a",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d034-9150-83e8-8996-3bec3afde52a?messageId=f2fca384-c4b1-45b1-945b-cd465238e60b",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ORACLE-04",
+      "prompt": "ICARUS Context Ledger checkpoint | ORACLE-04\nPreserve each source lineage classification, original-versus-repost distinctions and what independent evidence would change the status. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ORACLE-04/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ORACLE-05",
+      "conversation_url": "https://chatgpt.com/c/6b14d03e-7c3c-83ea-a5ad-eecf7b79695d",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d03e-7c3c-83ea-a5ad-eecf7b79695d?messageId=88bcd15b-1039-4c3e-8d35-6ac82c6ec2f6",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ORACLE-05",
+      "prompt": "ICARUS Context Ledger checkpoint | ORACLE-05\nPreserve exact geometry measurement steps, known scale/orientation constraints, and the specific auth or endpoint uncertainty that prevents quantitative claims. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ORACLE-05/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ASC-01",
+      "conversation_url": "https://chatgpt.com/c/6b14cfc7-66c0-83ea-90ce-7b5029bd68e8",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cfc7-66c0-83ea-90ce-7b5029bd68e8?messageId=d1d8cf16-2f12-46f6-96da-d08418b7d2b3",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ASC-01",
+      "prompt": "ICARUS Context Ledger checkpoint | ASC-01\nPreserve restart/admission acceptance criteria and the exact raw A30 traces required to exercise them; isolate the tests that did not use native evidence. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ASC-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ASC-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d049-8bec-83ea-b9e3-ab466080a428",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d049-8bec-83ea-b9e3-ab466080a428?messageId=09350f96-8934-4222-a1b5-994d86c8fa24",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ASC-02",
+      "prompt": "ICARUS Context Ledger checkpoint | ASC-02\nPreserve journal schema, ordering, and crash-projection evidence, plus the input linkage needed before adopting it into the real supervisor. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ASC-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ASC-03",
+      "conversation_url": "https://chatgpt.com/c/6b14d057-8430-83ea-968e-9619083a84ee",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d057-8430-83ea-968e-9619083a84ee?messageId=75a82f17-6a8a-4a89-8411-a8cd39bee3a8",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ASC-03",
+      "prompt": "ICARUS Context Ledger checkpoint | ASC-03\nPreserve capacity fixture tests for 3,800 MiB, three stable samples, interruptions and protected-process boundaries. Do not state fixture samples as current machine values. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ASC-03/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ASC-04",
+      "conversation_url": "https://chatgpt.com/c/6b14d062-e164-83ea-86c8-247733854445",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d062-e164-83ea-86c8-247733854445?messageId=5ffd1cde-dd18-4bbd-88cd-f3f243503295",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ASC-04",
+      "prompt": "ICARUS Context Ledger checkpoint | ASC-04\nPreserve isolated worker lifecycle checks for duplicate claim, bounded timeout, crash recovery and proof that host changes or dispatch were not tested. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ASC-04/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "ASC-05",
+      "conversation_url": "https://chatgpt.com/c/6b14d06b-cd84-83ea-8819-ea930735af23",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d06b-cd84-83ea-8819-ea930735af23?messageId=1a1d796e-3c47-42b7-aff9-d320ad6cb299",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/ASC-05",
+      "prompt": "ICARUS Context Ledger checkpoint | ASC-05\nPreserve the evidence-and-cost rubric and proofs for separating runtime, deterministic replay and model quality, with explicit untested live-inference status. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/ASC-05/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "STARNET-01",
+      "conversation_url": "https://chatgpt.com/c/6b14cfd6-2364-83ea-a7c2-e9cf7274fb84",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14cfd6-2364-83ea-a7c2-e9cf7274fb84?messageId=bcdef8ef-3be5-4cb4-ad5f-c057bd868f67",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/STARNET-01",
+      "prompt": "ICARUS Context Ledger checkpoint | STARNET-01\nPreserve reducer contract, exact fixture outputs and freshness rules; link the result usable by STARNET-02 and P50-12. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/STARNET-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "STARNET-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d080-0df0-83ea-9bc2-90562cd32dc3",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d080-0df0-83ea-9bc2-90562cd32dc3?messageId=a92128fa-f5f2-48e5-b986-e74b22b830fb",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/STARNET-02",
+      "prompt": "ICARUS Context Ledger checkpoint | STARNET-02\nPreserve the dashboard fixture, viewport/accessibility proofs, and what remains before a genuine service payload or deployed UI can be accepted. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/STARNET-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "STARNET-03",
+      "conversation_url": "https://chatgpt.com/c/6b14d088-6c60-83ea-a1ff-748b7488f98d",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d088-6c60-83ea-a1ff-748b7488f98d?messageId=a259f03c-2fc8-491a-8d03-9f724a299d8f",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/STARNET-03",
+      "prompt": "ICARUS Context Ledger checkpoint | STARNET-03\nPreserve the read-only adapter and known outcomes for healthy, stale, unauthorized and missing fields. Do not represent fixtures as live endpoints. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/STARNET-03/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "STARNET-04",
+      "conversation_url": "https://chatgpt.com/c/6b14d08e-c3d4-83ea-9a71-6f00958e0459",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d08e-c3d4-83ea-9a71-6f00958e0459?messageId=b16f3055-f777-4df1-9e3f-c3d4a368cc51",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/STARNET-04",
+      "prompt": "ICARUS Context Ledger checkpoint | STARNET-04\nPreserve the permission-aware handoff panel contract, accessibility acceptance and tool-available versus action-authorized boundaries. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/STARNET-04/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "DATA-01",
+      "conversation_url": "https://chatgpt.com/c/6b14d11a-79ac-83ea-b998-fdae54f7b117",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d11a-79ac-83ea-b998-fdae54f7b117?messageId=3043cd14-8ff6-47ff-b537-40e8eddef086",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/DATA-01",
+      "prompt": "ICARUS Context Ledger checkpoint | DATA-01\nPreserve CSV fixture inputs and exact rejected-row counts across duplicate, chronology, OHLC and timezone cases, with real importer verification marked separately. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/DATA-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "DATA-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d125-1044-83e9-901e-ea28c80b8054",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d125-1044-83e9-901e-ea28c80b8054?messageId=3fee499c-09cb-49d6-958b-a8a98ef2fd43",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/DATA-02",
+      "prompt": "ICARUS Context Ledger checkpoint | DATA-02\nPreserve exchange trade date, UTC, dated contract and display-series rules plus DST/early-close cases and their synthetic status. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/DATA-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "RELEASE-01",
+      "conversation_url": "https://chatgpt.com/c/6b14d12e-3b30-83ea-abab-281664821596",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d12e-3b30-83ea-abab-281664821596?messageId=52012040-cf0f-4bf8-a450-ae82cc2eab26",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/RELEASE-01",
+      "prompt": "ICARUS Context Ledger checkpoint | RELEASE-01\nPreserve exact package manifests and missing/hash/manifest-mixup test results; keep MFFU and ASCENSION artifacts qualified separately. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/RELEASE-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "RELEASE-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d137-9adc-83ea-927b-687a91e81a84",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d137-9adc-83ea-927b-687a91e81a84?messageId=ea20d482-5e3a-4606-9f27-0f69c20ecdd4",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/RELEASE-02",
+      "prompt": "ICARUS Context Ledger checkpoint | RELEASE-02\nPreserve the inspected HEAD, actual journal.py finding, current CI check observed at that same revision, and which historical errors were not reproduced. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/RELEASE-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "TOOLS-01",
+      "conversation_url": "https://chatgpt.com/c/6b14d14a-f1e0-83e9-a619-ae45234e4800",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d14a-f1e0-83e9-a619-ae45234e4800?messageId=b072c9c7-41ad-4f07-8713-503aa95a4660",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/TOOLS-01",
+      "prompt": "ICARUS Context Ledger checkpoint | TOOLS-01\nPreserve the capability-cost matrix, fail-closed rules and mock evidence. Distinguish a visible connector from permission to invoke it. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/TOOLS-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "TOOLS-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d155-2684-83ea-8f6e-e46c5a0f2ade",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d155-2684-83ea-8f6e-e46c5a0f2ade?messageId=d9a1a058-6108-42ba-8a02-c0a5fe6da4b7",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/TOOLS-02",
+      "prompt": "ICARUS Context Ledger checkpoint | TOOLS-02\nPreserve the remote connectivity diagnostic and mock receipts, separating terminal reachability, screen control, browser authentication and app health. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/TOOLS-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "QA-01",
+      "conversation_url": "https://chatgpt.com/c/6b14d15e-c90c-83e9-b6df-7d5678e122d6",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d15e-c90c-83e9-b6df-7d5678e122d6?messageId=52d5ef31-d827-4629-b221-4b476a07ae80",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/QA-01",
+      "prompt": "ICARUS Context Ledger checkpoint | QA-01\nPreserve receipt verification rules and executed fixture evidence separating native compile, genuine Simulation readback, deployment and fixture results. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/QA-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "QA-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d168-219c-83ea-85a9-2af96923005a",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d168-219c-83ea-85a9-2af96923005a?messageId=585a4dae-c8f1-4fb9-94fd-9d2bb9acc702",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/QA-02",
+      "prompt": "ICARUS Context Ledger checkpoint | QA-02\nPreserve handoff compiler inputs, exact artifact identity and dedupe rules; show the rejection of a plan mislabeled as an executed result. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/QA-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-01",
+      "conversation_url": "https://chatgpt.com/c/6b14d790-8c74-83ea-8a48-60d1abb0b2a3",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d790-8c74-83ea-8a48-60d1abb0b2a3?messageId=33dc9ca9-19ef-4e03-a140-f0b103305932",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-01",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-01\nPreserve the M16 vs S04/S05 source-lineage decisions and what would make an image independent; quote no more material than necessary. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-01/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-02",
+      "conversation_url": "https://chatgpt.com/c/6b14d799-b048-83e9-a02e-4df1fbf1b8c8",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d799-b048-83e9-a02e-4df1fbf1b8c8?messageId=a6cb7977-4ddb-4ae2-8a2c-e57d54dd401f",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-02",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-02\nPreserve the Nov 18/Nov 25-A relative geometry boundary, fixed 8/16/32 comparisons, and what would actually refute the shared denominator. No inferred exact contract or price. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-02/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-03",
+      "conversation_url": "https://chatgpt.com/c/6b14d7a5-0534-83e9-a1ff-65ee3b3faafa",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7a5-0534-83e9-a1ff-65ee3b3faafa?messageId=e933d543-5cef-4338-9b6d-a9c6a0c0dc9c",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-03",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-03\nPreserve the columns that separate displayed original, forward-wrapper, edit marker and publication proof. Mark every unauthenticated field unknown. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-03/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-04",
+      "conversation_url": "https://chatgpt.com/c/6b14d7af-4d70-83ea-9910-b8e7631a35a0",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7af-4d70-83ea-9910-b8e7631a35a0?messageId=cbc7e104-af57-4b53-b2a3-e472ee1df650",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-04",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-04\nPreserve exact C41/C40/X40 source pins, reproduction manifest and original Windows receipts. Separate repository verification from independent Windows runtime proof. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-04/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-05",
+      "conversation_url": "https://chatgpt.com/c/6b14d7b9-cfc4-83e9-bda4-22d5fc0143e7",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7b9-cfc4-83e9-bda4-22d5fc0143e7?messageId=a44e5aad-e56e-4c49-99d6-988cd4499f8a",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-05",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-05\nPreserve X41’s four contracts and 15 opportunities, reconciliation for all 60 missing contract-window entries, and why fixtures cannot be admitted or scored. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-05/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-07",
+      "conversation_url": "https://chatgpt.com/c/6b14d7d2-6220-83ea-a4fc-f59762c9ede8",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7d2-6220-83ea-a4fc-f59762c9ede8?messageId=95d5d0f9-3ae4-4713-8603-5ceb269454a2",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-07",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-07\nPreserve the exact RC1 dependency inventory and offline checks; list unpinned or unavailable dependencies without installing them. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-07/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-08",
+      "conversation_url": "https://chatgpt.com/c/6b14d7dc-d18c-83e8-affb-e73b40da7739",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7dc-d18c-83e8-affb-e73b40da7739?messageId=3dbfdd35-4bc0-4a40-9a2d-d6377a504366",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-08",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-08\nPreserve metadata-only provenance decisions and quarantine requirements for opaque provider artifacts; no payload transfer or inspection. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-08/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-09",
+      "conversation_url": "https://chatgpt.com/c/6b14d7e8-d21c-83e9-8a08-6db74ce3201d",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7e8-d21c-83e9-8a08-6db74ce3201d?messageId=8300fa52-5b10-45bd-8ab6-5be62098a438",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-09",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-09\nPreserve the 20 isolated readback tests, immutable IDs and rules for repeats/corrections/missing observations. No real brokerage qualification. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-09/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-10",
+      "conversation_url": "https://chatgpt.com/c/6b14d7f2-c734-83e9-bd07-139288511202",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d7f2-c734-83e9-bd07-139288511202?messageId=7c5be321-7ba4-4f7f-8200-1cca4c268c4d",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-10",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-10\nPreserve the isolated A30 adapter, input/output contract and exact hashes or raw trace fields missing for native verification. No enrichment of timestamps or receipts. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-10/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-11",
+      "conversation_url": "https://chatgpt.com/c/6b14d806-8cdc-83e9-8a5c-d27b2f661463",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d806-8cdc-83e9-8a5c-d27b2f661463?messageId=9a4c84d2-489a-4970-897a-95be24f90f37",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-11",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-11\nPreserve the migration fixture and refusal tests for active/stale/unknown states; label SQLite fixture results separately from the real supervisor or host. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-11/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-12",
+      "conversation_url": "https://chatgpt.com/c/6b14d810-4728-83ea-a40a-c6aa0c186fa3",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d810-4728-83ea-a40a-c6aa0c186fa3?messageId=0247ba46-2f61-4368-8659-f8201c58f297",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-12",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-12\nPreserve source pins for the reducer/composition adapter, 19 isolated checks, and the genuine payload/interface still needed before integration is verified. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-12/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-13",
+      "conversation_url": "https://chatgpt.com/c/6b14d81c-1ef4-83ea-b9ec-f115ea1cbb9a",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d81c-1ef4-83ea-b9ec-f115ea1cbb9a?messageId=6b521c53-0764-4b51-9e8a-bd657761c735",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-13",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-13\nPreserve reviewer identity mapping, stale receipt handling and evidence hierarchy fixtures; no trust claim based solely on a SHA. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-13/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-14",
+      "conversation_url": "https://chatgpt.com/c/6b14d825-b2a8-83e9-ba4f-6883804a74c7",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d825-b2a8-83e9-ba4f-6883804a74c7?messageId=6e35c312-4af9-45de-bd8b-4a46148ef375",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-14",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-14\nPreserve test evidence distinguishing exact dated contract rows from adjusted chart series and identify the real importer API still needed. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-14/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    },
+    {
+      "job_id": "P50-15",
+      "conversation_url": "https://chatgpt.com/c/6b14d82f-9fa0-83e8-be14-3194d6a0deae",
+      "last_reviewed_reply": "https://chatgpt.com/c/6b14d82f-9fa0-83e8-be14-3194d6a0deae?messageId=b7fb42c0-1f35-4cb5-8f79-f346664c1bbe",
+      "status": "draft_not_sent",
+      "dedupe_key": "icarus-context-ledger/checkpoint-001/P50-15",
+      "prompt": "ICARUS Context Ledger checkpoint | P50-15\nPreserve the coverage index and omission/dedupe fixtures. Distinguish a drafted, posted and verified prompt; do not represent this outbox as autonomous dispatch. Start from your verified result in this conversation. Follow START.md at https://github.com/reppiks490/icarus-context-ledger. Include immutable references or hashes, exact commands and observed results, limitations and a named owner/next action. If authorized access permits, write only handoffs/P50-15/checkpoint-001.md or the next unused sequence and return its commit and file link; otherwise return ready-to-save Markdown here. No raw transcripts, credentials, new spending, deployment, installs, changing other chats, market orders or edits elsewhere. Keep your original task scope."
+    }
+  ]
+}
