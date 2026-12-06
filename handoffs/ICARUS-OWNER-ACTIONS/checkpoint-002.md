@@ -12,14 +12,21 @@ real account is touched anywhere, and no deployment is made.
 
 | PR | Branch | Head | State | RED → GREEN |
 |---|---|---|---|---|
-| #131 | `fix/mission-coverage-status-fail-closed` | `01cb9e1` | draft, 3/3 checks success | `mission/compiler.py` accepted 4 unrecognised `data_coverage.status` values → all rejected; 61/61 tests, 25/25 compiler tests |
+| #131 | `fix/mission-coverage-status-fail-closed` | `01cb9e1` | draft, 3/3 checks success, `git merge-tree` vs today's `main` exits 0 | `mission/compiler.py` accepted 4 unrecognised `data_coverage.status` values → all rejected; 61/61 tests, 25/25 compiler tests |
 | #134 | `fix/coordination-board-drift-gate` | `2cad9cd` | draft, `clean`, 3/3 checks success | new `coordination_fabric/check.py`; 6 gate tests failed `No module named 'coordination_fabric.check'` → 6/6 pass, 65/65 suite; strict mode rejects the live 259-minute-stale board, `--staleness-only` ok at 1440 min |
 | #135 | `revive/utf8-io-20261204` | `9997bdf` | draft, `clean`, 3/3 checks success | on `main` the session file is absent (`git show` → 128) and #123 is `CONFLICTING` → 545 events / 82 sessions `valid: true`, suite OK. No code RED/GREEN claimed: the fix lives in `Icarus` PR #524 |
 | #136 | `revive/source-integrity-20261204` | `3b9bd67` | draft, `clean`, 3/3 checks success | 538/81 → 546/82 `valid: true`, suite OK. No code RED/GREEN claimed: contract lives in `Icarus` PR #525 |
-| #137 | `revive/federation-index-20261204` | `eb39047` | draft, checks running | 538/81 → 540/82 `valid: true`, suite OK. Tractable as records; code half lives in `Icarus` PR #522 |
+| #137 | `revive/federation-index-20261204` | `eb39047` | draft, `clean`, 3/3 checks success | 538/81 → 540/82 `valid: true`, suite OK. Tractable as records; code half lives in `Icarus` PR #522 |
 
 All four branches are cut from today's `main`, carry only their own files, and were never rebased or
 force-pushed. Nothing was merged and no auto-merge was armed.
+
+## Verdict on #131
+
+**Genuinely mergeable, not superseded.** Nothing in this lane replaces the `data_coverage.status`
+fail-closed fix; it is a two-commit, self-contained change to `mission/compiler.py` plus its test,
+3/3 offline-record gates are green on the head, and `git merge-tree --write-tree origin/main origin/fix/mission-coverage-status-fail-closed` exits 0 against today's `main`. It stays a draft only because
+merging is the owner's call.
 
 ## Decisions that must not be undone
 
@@ -46,6 +53,8 @@ force-pushed. Nothing was merged and no auto-merge was armed.
 - The board's 5-minute refresh is not committing: `generated_at_utc 2026-12-06T13:35:23Z` was 254–259
   minutes stale while this lane ran. The gate in #134 now catches that; the scheduler itself is not
   fixed by this lane.
+- The code halves of #524, #525 and #522 cannot be revived from here: they are `icarus_engine/**` in
+  `reppiks490/Icarus`, a sibling repository this lane must not touch.
 
 ## Owner-only items
 
@@ -62,5 +71,6 @@ force-pushed. Nothing was merged and no auto-merge was armed.
 
 - Claimed work in sibling repositories is recorded, not re-verified; no test was run outside
   `icarus-owner-actions`.
-- #137's CI was still running at the time of writing; its state is recorded as such.
+- #131's mergeability reads `unknown` from the API for this draft head; the no-conflict claim rests on
+  a local `git merge-tree` run against today's `main`, not on GitHub's computation.
 - Umbra (`umbra-sovereign-worlds`) and every other sibling repo were not touched.
