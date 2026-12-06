@@ -57,7 +57,7 @@ Both are in the bridge's public webhook path and were verified absent from the e
 - **Defect.** `/webhook` took the allowlist subject from `X-Forwarded-For` / `CF-Connecting-IP` for every request. With `ENFORCE_IP_ALLOWLIST=1`, any caller could name an allowlisted TradingView address.
 - **Reproduction (RED, `main` @ `fd9dd82`).** New `tests_engine/test_bridge_webhook_allowlist.py`: a request from peer `testclient` with `X-Forwarded-For: 52.89.214.238` returned **200** and planned an order (`{"status":"partial","symbol":"QQQ","target_shares":40}`); expected 403. Same with `CF-Connecting-IP`.
 - **Fix.** Resolve from `request.client.host`; read forwarding headers only when that peer is in the new `TRUSTED_PROXY_IPS` setting (env `TRUSTED_PROXY_IPS`, default empty = ignore headers).
-- **GREEN.** `pytest -q tests_engine/test_bridge_webhook_allowlist.py tests_engine/test_bridge.py tests_engine/test_bridge_background.py` → **14 passed, 2 skipped**.
+- **GREEN.** `pytest -o addopts="" tests_engine/test_bridge_webhook_allowlist.py tests_engine/test_bridge.py tests_engine/test_bridge_background.py` → **13 passed, 1 skipped**.
 - **Artifact identity.** Branch `fix/webhook-allowlist-spoof`, API commit `e209c09cb71ad0a420f44f49cfd79974674addeb`. API blob SHAs equal local `git hash-object`: `config.py` `ed55db3f96b0db0e9286fe51a95e03181b66fb7a`, `webhook.py` `477911fa2ce28ea8290b588788495b900857dd15`, test `6efd37a7a2a2760807e71e527272fcca5be3d359`.
 - **PR.** https://github.com/reppiks490/Icarus/pull/538
 
@@ -66,17 +66,14 @@ Both are in the bridge's public webhook path and were verified absent from the e
 - **Defect.** The `AlertParseError` handler journaled `body[:300]` verbatim, including `"secret"`. Placeholder and malformed-JSON failures happen before the secret check, so an unauthenticated caller could force the live webhook secret into SQLite; `/admin/log` and tokenless `/status/public` serve it. Separately, the webhook secret and admin token were compared with `!=`, and `admin` stripped the substring `"Bearer"` anywhere in the header.
 - **Reproduction (RED, `main` @ `fd9dd82`).** New `tests_engine/test_bridge_webhook_secret.py`: after posting malformed JSON containing `S3CRET-XYZ-42`, `journal.recent_log()` contained the secret (both leak tests failed). `Authorization: bearer admin-token` returned 401 (expected 200 under a case-insensitive scheme).
 - **Fix.** `_redact_secrets()` masks JSON `"secret": "..."` and `secret=...` before logging; `hmac.compare_digest` on UTF-8 bytes for both secrets (non-ASCII works); strict `scheme SP token` parsing for `Authorization` with case-insensitive `Bearer`.
-- **GREEN.** `pytest -q tests_engine/test_bridge_webhook_secret.py tests_engine/test_bridge.py tests_engine/test_alert_template.py` → **14 passed**.
+- **GREEN.** `pytest -o addopts="" tests_engine/test_bridge_webhook_secret.py tests_engine/test_bridge.py tests_engine/test_alert_template.py` → **14 passed**.
 - **Artifact identity.** Branch `fix/webhook-secret-log-redaction`, API commit `33337d467057108dd552c83c45453efc0fe97030`. API blob SHAs equal local `git hash-object`: `models.py` `788da42c606c726264fa1fa8e5b8099b6300edf9`, `webhook.py` `e7dc79d192364026f944c6b5f462a20878da059c`, test `8f7465910499244427d619feb912085b61375470`.
 - **PR.** https://github.com/reppiks490/Icarus/pull/540
 - **Merge note.** #538 and #540 both touch `icarus_bridge/webhook.py`; the hunks are disjoint (module docstring/`_source_ip` vs `admin`/error-log redaction).
 
 ## 5. Suite state (repository's own tests, no changes to assertions)
 
-- First full run exposed missing optional dependencies, which were installed rather than skipped: `xgboost` (`.[ml]`) fixed all 48 `test_xgb_slot1` tests and 31 collection errors;
-
-`databento` (`.[databento]`) fixed `test_databento.py`; `httpx`/`fastapi`/`numpy` came from `.[dev]`/`.[bridge]`.
-
+- First full run exposed missing optional dependencies, which were installed rather than skipped: `xgboost` (`.[ml]`) fixed all 48 `test_xgb_slot1` tests and 31 collection errors; `databento` (`.[databento]`) fixed `test_databento.py`; `httpx`/`fastapi`/`numpy` came from `.[dev]`/`.[bridge]`.
 - **Full suite** (`pytest -q -n 8`): only six failures, all in `tests_engine/test_umbra_agent_lab.py` and `test_umbra_campaign.py`, all `PermissionError: [Errno 13] /sys/fs/cgroup/freebuff/…`. That is this container's cgroup visibility, not repository logic; the tests measure host memory from cgroup files.
 - **Suite excluding those two environment-bound files:** `pytest -q -n 8 --ignore=tests_engine/test_umbra_agent_lab.py --ignore=tests_engine/test_umbra_campaign.py` → **exit 0**, 100% of selected tests green.
 - No test was skipped, deleted, weakened or mocked to obtain these results; the excluded files fail before exercising Icarus code, at `pathlib.stat()` on the cgroup path.
