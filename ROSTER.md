@@ -83,7 +83,7 @@
 | W100-28 | Resource evidence decay | [Chat](https://chatgpt.com/c/6b14d987-0c60-83ea-bd32-88741b4edc0f) | ASC |
 | W100-29 | Recommendation evaluation | [Chat](https://chatgpt.com/c/6b14d98a-818c-83e9-bdd9-1cd6aacdb166) | ASC |
 | W100-30 | Clean stop acceptance | [Chat](https://chatgpt.com/c/6b14d98e-6328-83ea-bba0-152f2c303f78) | ASC |
-| W100-31 | Schema drift sentinels | [Chat](https://chatgpt.com/c/6b14d997-79e8-83e9-9e6a-a2dc0e46e584) | DATA |
+| W100-31 | Schema drift sentinels | [Chat](https://chatgpt.com/c/6b14d997-79e8-83ea-9e6a-a2dc0e46e584) | DATA |
 | W100-32 | Session trade-date join | [Chat](https://chatgpt.com/c/6b14d99a-f0ac-83e9-9cb4-fcae7f61c97f) | DATA |
 | W100-33 | Continuous series labels | [Chat](https://chatgpt.com/c/6b14d99e-b044-83ea-aaef-ab6572a28088) | DATA |
 | W100-34 | Dead-feed presentation | [Chat](https://chatgpt.com/c/6b14d9a2-b208-83ea-89c0-6f56849e0325) | DATA |
