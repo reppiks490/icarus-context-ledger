@@ -1,0 +1,8 @@
+{
+  "base":"b934264500c0144b74b25d253487ad7ed0a488cc",
+  "comparison":{"ahead_530":46,"behind_530":7,"overlap":["docs/integrations/MFFU.md","icarus_engine/connections-ui.js","icarus_engine/mffu_ninjatrader_bridge.py","icarus_engine/server.py","integration/mffu-ninjatrader/README.md","pyproject.toml","tests_engine/test_connections_layout_browser.py","tests_engine/test_mffu_ninjatrader_bridge.py"]},
+  "branches": {
+    "517":{"head":"1aaa66cde5249856b5f9e9fbca72815f719308ee","bridge_blob":"e02abc79fc6a1308c24852fbbc2c1a375fd0f92d","server_blob":"37ca0b14721031f4feb3edf7b5e5a9ad27b6dee1","signature":"def __init__(self, *, clock=None, journal_path=None):","call":"mffu_bridge = MffuBridge(journal_path=os.path.join(port.base_dir or os.getcwd(), \"audit\", \"mffu_bridge.sqlite3\"))","journal":"MffuCommandJournal","command_contract":{"commands":[],"execution_authorized":false,"orders_blocked":true,"supported_operations":["submit","cancel","change","flatten"]}},
+    "530":{"head":"d9ee61e08cb11da463654e509b654d72cc95c7ea","bridge_blob":"02fe3eda6d2db570b37a0c921cc9ec9c60c57b37","server_blob":"3ff64e15bbb0012c99a637b382e6af4ffa15ee44","signature":"def __init__(self, *, clock=None, readback_root=None):","call":"mffu_bridge = MffuBridge(readback_root=port.base_dir or os.getcwd())","journal":"ReadbackJournal","command_contract":{"commands":[],"execution_authorized":false,"orders_blocked":true,"reason":"ORDER_ROUTE_NOT_IMPLEMENTED_AND_MFFU_PROFILE_UNQUALIFIED"}}
+  }
+}
