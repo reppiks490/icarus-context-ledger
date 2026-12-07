@@ -1,0 +1,20 @@
+# ICARUS RIOS R3 — governed research campaign (fixture)
+State: REVIEW; no merge, deployment, native execution, spend, or additional authority. Independent reviewer proposed: QA-01 / ATHENA, not dispatched.
+
+## Exact source and reproduction
+- Parent R2: ab8b8baaf233fe38f46bcbcb855f5bc78bb83dad
+- Source bundle commit: bc3cd90e13d1f1ba0caf7d73c3a860fe629b2a8f
+- `RIOS_R3_source.zip.b64`: Git blob f910645b5b54d3ca104a69673a0a12898207b2b0. Decode with Python standard library: `python -c "import base64,pathlib; pathlib.Path('RIOS_R3_source.zip').write_bytes(base64.b64decode(pathlib.Path('RIOS_R3_source.zip.b64').read_bytes()))"`
+- Decoded ZIP SHA256: 8bea3778960c4c93c542d7b7510a283af64fb00adc3c4713d262a93fa6eac196; decoded Git blob ad65be6e9bd0751e4b6b37222ed46f17cc0df684. Read back the committed text and re-created decoded blob; matched exact local Git identity.
+- Extract into an empty disposable directory; run `python -m unittest -v`. Linux required for actual subprocess resource limit tests. No installs.
+- Observed full isolated final suite: 89 tests, 5.647 s, OK (26 R1/R2 + 63 R3). Source archive contains all tested Python files; full local evidence ZIP SHA256 25d848d7ae0b40369bbaa809a65b99abda3f40352f9b1b29a652433e08d70c30 (provided to owner separately, not attached to this commit).
+
+## Results
+1. Governor: explicit fresh available zero-cost fixture quotes; unknown, nonzero, stale, future, duplicate and malformed data denied; deterministic greedy selection within declared aggregate job/row/byte/CPU budgets. 250 seeded randomized oracle comparisons.
+2. Commitment: freeze hypothesis, rival, root population and fixture registration clock; immutable terminal outcome; semantic readback rejects inconsistent arithmetic and changed inputs; concurrent same/conflicting result controls.
+3. Actual-source APEX seam: copied and verified exact blobs at ICARUS commit efc30f7ee4972295f4323ad326b0e5d5351167f6, information_gain.py 03a909b53b3ad72c8de0ec06a28966f27c62db6c, contracts.py 5a50d43ed2ec4445776ba66b9498f48feb998b93. Reproduced upstream missing-cost default (observation score 1.0; compute score 999999999.9999999). Guard excluded unknown-cost candidate before unmodified ranking; not a production bug fix or proof of billing.
+4. Fixed-function Linux worker: actual CPU-limit, address-space and wall-time probes; no arbitrary code runner. Initial positive and memory probes intermittently returned CPU_LIMIT with 1-second soft limit. Preserved failure logs; positive/memory controls given 3-second CPU and 4-second wall headroom; deliberate CPU negative kept one-second soft limit. No proven cause of transient timing.
+5. Campaign: durable plan/spec/quote binding; single serial attempt per campaign, zero-cost quote recheck, pre-claim and terminal checks, no automatic retry. Actual process exit 73 after claim left RUNNING_UNRESOLVED and denied replay; inherited actual pre-commit crash control retained. Final serial regression observed RED (second job reached worker) then GREEN (second job denied); final suite green. Commitment clock initial failing fixture corrected from event exactly at registration to strictly later; denial rule unchanged.
+
+## Review gates
+All scientific and cost data are synthetic; no real market score, authenticated quote, verified root ancestry or independently witnessed pre-outcome time. Greedy priority is not global optimization. Per-campaign reservation is not global resource accounting. Linux child limits do not establish Windows or host-level admission, full parent I/O bounds, or an arbitrary-code security sandbox. Hashes/semantic replay are not tamper-proof against wholesale database rewrite. Unresolved claim freezes its campaign; no automatic recovery. Independent personnel review and hosted/native APEX integration remain pending. Do not claim charter stage R3 complete. Next: review exact source, global budget authority and generation reconciliation; then propose a narrow actual-source adapter on a separately authorized branch.
