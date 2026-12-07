@@ -1,0 +1,24 @@
+# ICARUS convergence acceptance — 2026-12-07
+
+REVIEW ONLY. Canonical coordination session chatgpt-20261207-ecosystem-convergence-0743. This is an additive isolated candidate, not a native release or deployment. No additional spending, live orders, restarts, paid provider calls, or production modifications.
+
+## Reproduce the published subset
+From this directory run `python -W error::ResourceWarning -m unittest -v` for the published 29 tests (14 watch guard, 15 MFFU seam). Also run `python probe_upstream.py`. The nine published Python/JSON files match the corresponding locally tested Git blobs. The full local evidence archive additionally contains readiness and snapshot tests, raw test logs, and manually normalized job metadata; the local suite passed 68 tests in 0.007s, zero failures/errors/skips. The full archive could not be transferred to GitHub in this session; do not represent the published subset as the full evidence archive. Local archive SHA256 8ed7f1afdd6aed6b66fb9152e5a589ba6a056d51f8730c23188c27121f04da51. No independent review yet.
+
+## Engine
+Review Icarus-engine #309 head f7cc2464f0c33a0bae8a34ec78d7e8a7c2310b66 stacked on #308 c4eb2c9d4b5bf0ab696228e7bf7afca840a00dc2. Exact upstream watch.py blob 519b5f810bdb1ea951f7f7d34472e09258dae184; the two function excerpt blob 6a89e288a7a33cbaa97892c4b528c9d8dc08f294; full timestamp source blob d83e08f9d789d4ccd83d5fe303e039ec4fa887e7. The reduced explicit policy probe returned GREEN on nine problematic edge conditions (missing/negative attempted counts, success exceeding attempts, NaN peer age, infinite bound, NaN/Boolean floor, future by 40 ms, stale by 40 ms) plus intentional fallback cadence. Guard rejects all ten; clean control passes, chained UNKNOWN remains UNKNOWN. The full default policy has a chained UNKNOWN lane: this is not proof of a production false-GREEN. Fallback rejection is a proposed conservative policy change. Review against full Engine suite before integrating. The actual production files are untouched.
+
+## MFFU
+#517 head 1aaa66cde5249856b5f9e9fbca72815f719308ee vs #530 d9ee61e08cb11da463654e509b654d72cc95c7ea: diverged at b934264500c0144b74b25d253487ad7ed0a488cc; #530 46 ahead, 7 behind #517; eight overlapping paths in source_seams.json. #530 vs canonical main was 175 ahead, 86 behind. #517 MffuBridge uses journal_path/command journal; #530 readback_root/readback journal. Both own-branch joins pass, both cross-wires fail. Source excerpts return no commands and false execution authority. The AST checker is static, not a native bridge test. Compose one reviewed candidate preserving both stores, exact account scope, error boundaries and deterministic replay. Verify actual combined server and separate native Editor F5 and Simulation receipts. No arming.
+
+Selected tests on #513, #514, #517 green; #530 selected tests green but browser failure run 47423390964 and success 47423582697 coexist on its exact head; no supersession receipt asserted. Proposed owner MFFU-06/CORE; not dispatched.
+
+## Whole ecosystem snapshot
+- Canonical main efc30f7ee4972295f4323ad326b0e5d5351167f6: verify run 47697444025 job 146237167231 success; source-integrity run 47744640561 success. Tests run 47697443344 four selected jobs green; run 47744640471 three engine/restart/Windows cancelled, mobile success. REVIEW, not clean release. Native restart held.
+- Phone #471 merged, physical pairing not observed. Adaptive Brain #523 merged; exact source manifest 47 referenced subsystems (46 test paths) and six registry-only. Runtime realization and StarNet native route/reconnect still unverified.
+- Engine main advanced from 8f85e4e7bae68b9ad4d476fff03bcaf0f825e005 to e89ceb2b947867b8f39e7bad7b7a31bafda62f37, only peer packet changed. #308/#309 remain open. Canonical acceptance binds earlier heads, not current pair.
+- Data health blob 67c3b4d8654ee00a82b9a461dbacfc3f6791c00f: 86 rows, 33 OK, 37 FAILING, 6 BLOCKED, 5 DEGRADED, 5 STALE. 34 failing Databento feed rows cite root not in CL_DATABENTO_ROOTS. Manifest blob 1ce5c66892020ebd2831dfc78242dee525c6c2bc: 55 IDs; not a fresh-data receipt. No provider requests.
+- Oracle/Fade original-method evidence still blocked, no real windows scored. ASC historical A30 trace not established. RIOS #7 draft at 630ad6f365d4aa3a6787a81ced3367d91338af9d; earlier 167 tests not rerun.
+- Locally tested readiness.py with 34 tests and 5 snapshot tests reconciles 42 selected observed job records into 12 declared gates: 5 PASS, 2 REVIEW, 2 UNKNOWN, 3 BLOCKED. Data-health FAIL separate. Capture time is not CI completion time. Conditional gate passes do not authenticate native evidence or establish a complete release policy. Tests and snapshot for this module remain in local archive.
+
+Proposed independent reviews: Engine/Release QA; MFFU-06/CORE; DATA QA; native StarNet/AETHER; Oracle/HERMES/ATHENA; ASC/CHRONOS; RIOS/QA-01. No other chat dispatch, production merge, deployment, or operational authorization.
