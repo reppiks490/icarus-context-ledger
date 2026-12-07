@@ -1,6 +1,6 @@
 # ICARUS coordination board
 
-Updated 2026-12-06. Start here before changing project files or requesting another worker. This is the shared handoff for the coordinator, ChatGPT work lanes, and Freebuff. It complements the dated dispatch records; it does not change schedules, dispatch agents, or authorize edits.
+Updated 2026-12-07. Start here before changing project files or requesting another worker. This is the shared handoff for the coordinator, ChatGPT work lanes, and Freebuff. It complements the dated dispatch records; it does not change schedules, dispatch agents, or authorize edits.
 
 ## How to use the board
 
@@ -42,5 +42,6 @@ These are ownership and routing assignments, not claims that a worker is current
 | ORACLE-MATH | REVIEW | CHRONOS / ATHENA | Review conditional assumptions and counterexamples independently. Do not score synthetic paths as market outcomes. |
 | ORACLE-SOURCE | BLOCKED | MAIN + HERMES (distinct timing and attribution scopes) / ATHENA | Needs authenticated original source with sufficient clock/calibration evidence. Original-method validation remains at 2/10, with no real windows scored. |
 | CROSS-QA | READY | QA-01 / Release QA | Audit handoff grades across lanes; reject stale pins, copied test rows and unsupported native grades. No authority to promote builds. |
+| ENGINE-T1 | REVIEW | ENGINE / unassigned reviewer | PR #309 is open, ready and unmerged, stacked on #308 at `c4eb2c9d`: five Tier-1 fail-closed follow-ups, 10 files, hosted CI 15 checks (14 success, 1 skipped). Evidence: `handoffs/ICARUS-ENGINE/checkpoint-002.md`. Next: independent review of the PR; the live gate stays RED on the Icarus `GH006`/`verify-receipt` block, which is CORE/owner work. |
 
 The active reminder, hourly read-only reviewer, and separately requested manual chat batches keep their existing roles. This board does not turn on a separate repository sweep or give Freebuff automatic write access.
